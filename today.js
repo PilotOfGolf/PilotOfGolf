@@ -62,7 +62,7 @@ async function refreshPlan() {
 
     const contentType = response.headers.get("content-type") || "";
     if (!contentType.toLowerCase().includes("text/csv")) {
-      throw new Error("Google Sheets did not return CSV. Check that the sheet is published to the web.");
+      throw new Error("Google Sheets did not return CSV. Probably an issue on my part!");
     }
 
     const plan = parseFirstCsvCell(await response.text());
@@ -73,7 +73,7 @@ async function refreshPlan() {
       dateStyle: "medium",
       timeStyle: "short",
     }).format(new Date());
-    statusElement.textContent = `Last checked ${checkedAt}. This page refreshes hourly while open.`;
+    statusElement.textContent = `Last checked ${checkedAt}. This page should refresh hourly while open.`;
   } catch (error) {
     console.error("Unable to load today's plan.", error);
     if (!hasLoadedPlan) {
