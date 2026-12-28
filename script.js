@@ -8,7 +8,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const phoneCheckInput = document.getElementById("phone-check");
   const phoneNumber = document.getElementById("phone-number");
   const phonePrompt = document.getElementById("phone-prompt");
-  let correctAnswer = 0;
+  let correctAnswer;
 
   const applyTheme = (theme) => {
     root.setAttribute("data-theme", theme);
@@ -44,14 +44,12 @@ document.addEventListener("DOMContentLoaded", () => {
     const second = Math.floor(Math.random() * 10) + 1;
     correctAnswer = first + second;
 
-    if (phonePrompt) {
-      phonePrompt.textContent = `Solve to reveal the phone number: ${first} + ${second} =`;
-    }
+    phonePrompt.textContent = `Solve to reveal the phone number: ${first} + ${second} =`;
   };
 
-  generatePhoneChallenge();
-
   if (phoneRevealButton && phoneCheckInput && phoneNumber && phonePrompt) {
+    generatePhoneChallenge();
+
     phoneRevealButton.addEventListener("click", () => {
       if (phoneCheckInput.value.trim() === String(correctAnswer)) {
         phoneNumber.style.display = "inline";
