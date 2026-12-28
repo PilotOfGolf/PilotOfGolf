@@ -13,10 +13,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   };
 
-  const savedTheme = localStorage.getItem(storageKey);
-  const preferredTheme = savedTheme || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
-
-  applyTheme(preferredTheme);
+  applyTheme(root.getAttribute("data-theme") || "light");
 
   if (toggle) {
     toggle.addEventListener("click", () => {
