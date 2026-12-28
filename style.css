@@ -305,6 +305,11 @@ main {
   line-height: 1.45;
 }
 
+.publication-doi {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
 .blog-list {
   gap: 0;
 }
