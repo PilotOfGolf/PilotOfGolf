@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Today | Aiden Paul</title>
+    <meta name="description" content="A snapshot of what Aiden Paul is working on today." />
+    <link rel="canonical" href="https://azp.fyi/today/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Aiden Paul" />
+    <meta property="og:title" content="Today | Aiden Paul" />
+    <meta property="og:description" content="A snapshot of what Aiden Paul is working on today." />
+    <meta property="og:url" content="https://azp.fyi/today/" />
+    <meta name="twitter:card" content="summary" />
+
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script src="/theme-init.js"></script>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-bar">
+        <div class="site-brand">
+          <a href="/">Aiden Paul</a>
+        </div>
+
+        <div class="header-controls">
+          <button class="nav-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+
+          <button class="theme-switch" type="button" data-theme-toggle aria-label="Toggle color theme">
+            Dark mode
+          </button>
+        </div>
+
+        <nav id="primary-nav" class="site-nav" aria-label="Primary">
+          <ul class="nav-links">
+            <li><a class="nav-link" href="/">Home</a></li>
+            <li><a class="nav-link" href="/research/">Research</a></li>
+            <li><a class="nav-link" href="/projects/">Projects</a></li>
+            <li><a class="nav-link" href="/blog/">Blog</a></li>
+            <li><a class="nav-link" href="/resume/">Résumé</a></li>
+            <li><a class="nav-link" href="/connect/">Connect</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="page-content">
+      <section class="page-section container" aria-labelledby="today-heading">
+        <div class="section-content">
+          <h1 id="today-heading" class="page-title">Today</h1>
+          <p class="lead">What I’m aiming to do today.</p>
+
+          <div class="content-card today-card">
+            <p id="today-plan" class="today-plan" aria-live="polite" aria-busy="true">Loading today’s plan…</p>
+            <div class="today-meta">
+              <p id="today-status" class="today-status" role="status">Checking for the latest plan.</p>
+              <button id="today-refresh" class="theme-switch" type="button">Refresh now</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <p>© 2026 Aiden Paul</p>
+      </div>
+    </footer>
+
+    <script src="/script.js"></script>
+    <script src="/today.js"></script>
+  </body>
+</html>
