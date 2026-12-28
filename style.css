@@ -95,7 +95,7 @@ main {
 .site-brand {
   order: 1;
   margin: 0;
-  font-size: 1.35rem;
+  font-size: 1.2rem;
   font-weight: 700;
   letter-spacing: -0.035em;
   white-space: nowrap;
@@ -191,17 +191,25 @@ main {
   padding: 2.5rem 0 1rem;
 }
 
+.page-title {
+  margin: 0;
+  font-size: clamp(2rem, 3.2vw, 2.65rem);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 1.15;
+}
+
+.page-heading {
+  margin-bottom: 1rem;
+}
+
 .intro-banner {
   padding: 1rem 0 3.5rem;
 }
 
-.intro-banner h2 {
+.intro-banner .page-title {
   max-width: 25ch;
-  margin: 0;
   font-size: clamp(1.8rem, 4.2vw, 3.2rem);
-  font-weight: 650;
-  letter-spacing: -0.045em;
-  line-height: 1.14;
 }
 
 .lead {
