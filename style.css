@@ -226,7 +226,6 @@ main {
 }
 
 .section-content > p {
-  max-width: 75ch;
   margin: 0;
 }
 
@@ -243,7 +242,6 @@ main {
 }
 
 .content-card > p {
-  max-width: 75ch;
   margin: 0 0 1rem;
 }
 
