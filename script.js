@@ -4,11 +4,6 @@ document.addEventListener("DOMContentLoaded", () => {
   const menuToggle = document.querySelector("[data-menu-toggle]");
   const nav = document.querySelector(".site-nav");
   const storageKey = "pilotofgolf-theme";
-  const phoneRevealButton = document.getElementById("phone-reveal");
-  const phoneCheckInput = document.getElementById("phone-check");
-  const phoneNumber = document.getElementById("phone-number");
-  const phonePrompt = document.getElementById("phone-prompt");
-  let correctAnswer;
 
   const applyTheme = (theme) => {
     root.setAttribute("data-theme", theme);
@@ -39,27 +34,4 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  const generatePhoneChallenge = () => {
-    const first = Math.floor(Math.random() * 10) + 1;
-    const second = Math.floor(Math.random() * 10) + 1;
-    correctAnswer = first + second;
-
-    phonePrompt.textContent = `Solve to reveal the phone number: ${first} + ${second} =`;
-  };
-
-  if (phoneRevealButton && phoneCheckInput && phoneNumber && phonePrompt) {
-    generatePhoneChallenge();
-
-    phoneRevealButton.addEventListener("click", () => {
-      if (phoneCheckInput.value.trim() === String(correctAnswer)) {
-        phoneNumber.style.display = "inline";
-        phoneCheckInput.value = "";
-        generatePhoneChallenge();
-      } else {
-        phoneCheckInput.value = "";
-        phoneCheckInput.focus();
-        generatePhoneChallenge();
-      }
-    });
-  }
 });
