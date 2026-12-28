@@ -1,3 +1,7 @@
+document.querySelectorAll("[data-current-year]").forEach((element) => {
+  element.textContent = new Date().getFullYear();
+});
+
 document.addEventListener("DOMContentLoaded", () => {
   const root = document.documentElement;
   const toggle = document.querySelector("[data-theme-toggle]");
